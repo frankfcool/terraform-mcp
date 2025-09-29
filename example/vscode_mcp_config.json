@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "terraform-mcp": {
+            "type": "http",
+            "url": "http://0.0.0.0:8000/mcp"
+        }
+    }
+}
